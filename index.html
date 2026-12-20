@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Khadija Al-Maqbali</title>
+<meta name="claude:search" content="A personal portfolio website for a content creator and web developer. Visitors scroll through her story, social media results, top-performing Reels, AI content workflow, web projects, digital products, training work and services. Warm cream and deep teal-navy design with yellow highlights, Arabic and English typography and gentle motion.">
+<style>
+@font-face{font-family:"Thm";src:url(/_blob/88d7c934df30872a6e28a3521f5edddb) format("opentype");font-weight:400;font-display:swap}
+@font-face{font-family:"Thm";src:url(/_blob/b5ee78ba9d01f84c5b3f1b7a4b5a3839) format("opentype");font-weight:500;font-display:swap}
+@font-face{font-family:"Thm";src:url(/_blob/f7bf2ee2524e54e05078f5b1fd134d84) format("opentype");font-weight:700;font-display:swap}
+@font-face{font-family:"Thm";src:url(/_blob/bf5ada26b583ce25e78e5629d3b05a6c) format("opentype");font-weight:900;font-display:swap}
+@font-face{font-family:"ThmD";src:url(/_blob/0a9ac41a898bc9ed1985ab95d20909fe) format("opentype");font-weight:700;font-display:swap}
+@font-face{font-family:"ThmD";src:url(/_blob/9f5f2d925ed52e60976254a3e7383ee3) format("opentype");font-weight:900;font-display:swap}
+:root{color-scheme:light dark;--bg:light-dark(#FFFADD,#0B2630);--ink:light-dark(#0E2F3A,#FFFADD);--soft:light-dark(#4A6670,#B9CCC8);--card:light-dark(#FFFDF2,#123642);--line:light-dark(#EADFB0,#24505E);--navy:#0E2F3A;--cream:#FFFADD;--y:#FEE787;--g:#FFC24B;--o:#FF8A00;--t:#008B8B}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Thm",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,p{margin:0}
+h2{font:900 clamp(32px,4.6vw,56px)/1.05 "ThmD",Georgia,serif;letter-spacing:-.5px}
+h3{font-size:22px;font-weight:700;line-height:1.25}
+img{max-width:100%;display:block}
+a{color:inherit}
+.band{padding-block:clamp(56px,8vw,110px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+.kick{font-weight:700;color:var(--t);margin-bottom:14px;font-size:16px}
+.mk{background:var(--y);color:var(--navy);padding:0 .18em;border-radius:.18em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.lead{font-size:clamp(18px,1.6vw,21px);color:var(--soft);max-width:62ch}
+.shot{border-radius:18px;box-shadow:0 18px 44px #0e2f3a2e;background:#fff;width:100%;height:auto}
+.rv{transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv.off{transform:translateY(40px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv.off{transform:none}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px max(5vw,16px)}
+nav .logo{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:700}
+nav .logo span{background:var(--y);border-radius:12px;padding:6px 10px;display:flex}
+nav .logo img{height:30px;width:auto}
+nav .links{display:flex;gap:4px;overflow-x:auto}
+nav .links a{text-decoration:none;padding:10px 14px;border-radius:999px;font-weight:500;white-space:nowrap}
+nav .links a:hover,nav .links a:focus-visible{background:var(--y);color:var(--navy);outline:none}
+@media(max-width:820px){nav .links a:not(.cta){display:none}}
+nav .cta{background:var(--navy);color:var(--cream)!important}
+:root[data-theme=dark] nav .cta{background:var(--y);color:var(--navy)!important}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) nav .cta{background:var(--y);color:var(--navy)!important}}
+</style>
+<nav><div class="wrap">
+<a class="logo" href="#top">Khadija Al-Maqbali</a>
+<div class="links"><a href="#content">Content</a><a href="#workflow">Workflow</a><a href="#projects">Projects</a><a href="#products">Products</a><a href="#services">Services</a><a class="cta" href="#contact">Contact</a></div>
+</div></nav>
+
+<style>
+.hero{position:relative;overflow:hidden;background:var(--navy);color:var(--cream)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center;min-height:min(86vh,760px)}
+.hero h1{font:900 clamp(52px,8.4vw,112px)/.95 "ThmD",Georgia,serif;letter-spacing:-1.5px;animation:up .9s cubic-bezier(.2,.7,.2,1) both}
+.hero .role{font-size:clamp(19px,2vw,26px);font-weight:700;margin-top:26px;animation:up .9s .15s cubic-bezier(.2,.7,.2,1) both}
+.hero .role b{color:var(--y)}
+.hero .sub{color:#B9CCC8;margin-top:12px;font-size:18px;animation:up .9s .25s both}
+.hero .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px;animation:up .9s .35s both}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:999px;font-weight:700;text-decoration:none;transition:transform .25s}
+.btn:hover{transform:translateY(-3px)}
+.btn.y{background:var(--y);color:var(--navy)}
+.btn.l{border:2px solid #3E6773;color:var(--cream)}
+.pic{position:relative;justify-self:center;width:min(100%,460px);animation:pop 1.1s .1s cubic-bezier(.2,.7,.2,1) both}
+.pic .blob{position:absolute;inset:8% -6% -4% 10%;background:var(--y);border-radius:44% 56% 52% 48%/48% 42% 58% 52%;animation:morph 12s ease-in-out infinite}
+.pic img{position:relative;border-radius:220px 220px 28px 28px;aspect-ratio:4/5;object-fit:cover;width:100%;box-shadow:0 30px 60px #0007}
+.pic .tag{position:absolute;left:-18px;bottom:36px;background:var(--cream);color:var(--navy);border-radius:16px;padding:12px 16px;font-weight:700;box-shadow:0 14px 30px #0005;animation:float 5s ease-in-out infinite}
+.pic .tag small{display:block;font-weight:500;color:#4A6670;font-size:14px}
+.pic .tag2{left:auto;right:-14px;top:40px;bottom:auto;animation-delay:-2.5s}
+@keyframes up{from{transform:translateY(34px);opacity:0}to{transform:none;opacity:1}}
+@keyframes pop{from{transform:scale(.92);opacity:0}to{transform:none;opacity:1}}
+@keyframes morph{50%{border-radius:58% 42% 40% 60%/40% 60% 40% 60%;transform:rotate(6deg)}}
+@keyframes float{50%{transform:translateY(-10px)}}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr;padding-block:48px;min-height:0}.pic{width:min(100%,360px)}.pic .tag{left:4px}.pic .tag2{left:auto;right:4px}}
+.ticker{background:var(--y);color:var(--navy);overflow:hidden;white-space:nowrap;font-weight:700;font-size:20px;padding:14px 0}
+.ticker div{display:inline-flex;gap:40px;animation:tick 30s linear infinite;padding-right:40px}
+.ticker span::after{content:"✦";margin-left:40px;color:var(--o)}
+@keyframes tick{to{transform:translateX(-50%)}}
+</style>
+<header class="hero band" id="top"><div class="wrap">
+<div>
+<h1>Khadija<br>Al-Maqbali</h1>
+<p class="role">Content creator · <b>AI workflows</b> · Web developer</p>
+<p class="sub">Founder of Satr | سَطر · Sohar, Oman</p>
+<div class="btns"><a class="btn y" href="#projects">See my work</a><a class="btn l" href="#contact">Get in touch</a></div>
+</div>
+<div class="pic">
+<div class="blob"></div>
+<img src="img/hero.jpg" alt="Khadija speaking at a podium during the Maseer programme closing ceremony">
+<p class="tag">18.4K followers<small>on Satr’s Instagram</small></p>
+<p class="tag tag2">1.4M+ views<small>in a single month</small></p>
+</div>
+</div></header>
+<div class="ticker" aria-hidden="true"><div id="tk"></div></div>
+
+<style>
+.about .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,80px);align-items:center}
+.about .ph{border-radius:28px;width:100%;aspect-ratio:3/4;object-fit:cover;box-shadow:0 18px 44px #0e2f3a2e}
+.about h2{margin-bottom:22px}
+.about .lead+.lead{margin-top:14px}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:30px}
+.facts div{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}
+.facts b{display:block;font:900 30px/1.1 "ThmD",Georgia,serif}
+.facts span{color:var(--soft);font-size:15px}
+@media(max-width:820px){.about .wrap{grid-template-columns:1fr}.about .ph{max-width:420px}.facts{grid-template-columns:1fr}}
+</style>
+<section class="about band" id="about"><div class="wrap">
+<img class="ph rv" src="img/maseer.jpg" alt="Khadija standing between Maseer programme banners at Sohar Port and Freezone">
+<div>
+<p class="kick">About me</p>
+<h2>I make tech <span class="mk">simple</span>, and useful</h2>
+<p class="lead">I’m a content creator and full-stack developer from Oman. I turn technical ideas, like AI, websites and code, into short Arabic content people actually understand and can use.</p>
+<p class="lead">I studied physics with a minor in computer science, trained around 300 students in programming and electronics, and now run Satr, where AI helps me plan, write, design and publish every week.</p>
+<div class="facts">
+<div><b>BSc</b><span>Physics + Computer Science, Sultan Qaboos University</span></div>
+<div><b>~300</b><span>students trained in coding, Arduino and 3D design</span></div>
+<div><b>AR · EN</b><span>content and copy in Arabic (incl. Gulf dialect) and English</span></div>
+</div>
+</div>
+</div></section>
+
+<style>
+.stats{background:var(--navy);color:var(--cream)}
+.stats .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.stats .kick{color:var(--g)}
+.nums{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:30px}
+.nums div{background:#163D4A;border-radius:20px;padding:22px 24px}
+.nums b{display:block;font:900 clamp(40px,5vw,64px)/1 "ThmD",Georgia,serif;color:var(--y)}
+.nums span{color:#C9D6D2}
+.ig{background:#fff;border-radius:20px;padding:10px;box-shadow:0 24px 50px #0006;transform:rotate(-1.5deg)}
+.ig img{border-radius:12px}
+.stats .cap{color:#9FB3AE;font-size:14px;margin-top:14px}
+@media(max-width:820px){.stats .wrap{grid-template-columns:1fr}}
+</style>
+<section class="stats band" id="content"><div class="wrap">
+<div>
+<p class="kick">Satr on Instagram</p>
+<h2>Satr reached 18.4K followers in under three months</h2>
+<div class="nums">
+<div><b data-n="18.4" data-s="K">18.4K</b><span>followers</span></div>
+<div><b data-n="1.4" data-s="M+">1.4M+</b><span>views in a single month</span></div>
+<div><b data-n="251" data-s="K">251K</b><span>views on the top Reel</span></div>
+<div><b data-n="134" data-s="">134</b><span>posts published</span></div>
+</div>
+</div>
+<div class="rv"><div class="ig"><img src="img/ig.jpg" alt="Satr Instagram profile showing 134 posts and 18.4K followers"></div><p class="cap">Launched October 2026</p><a class="btn y" style="margin-top:18px" href="https://www.instagram.com/meetsatr/?utm_source=ig_web_button_share_sheet">Visit Satr on Instagram →</a></div>
+</div></section>
+
+<style>
+.reels .head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:32px}
+.arrows{display:flex;gap:10px}
+.arrows button{width:48px;height:48px;border-radius:999px;border:2px solid var(--line);background:var(--card);color:var(--ink);font-size:22px;cursor:pointer}
+.arrows button:focus-visible{outline:3px solid var(--t)}
+.row{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;scrollbar-width:thin}
+.reel{flex:0 0 clamp(220px,24vw,280px);scroll-snap-align:start}
+.reel figure{margin:0;border-radius:20px;overflow:hidden;box-shadow:0 18px 40px #0e2f3a33;transition:transform .35s;aspect-ratio:628/978;background:#0E2F3A}
+.reel figure img{width:100%;height:100%;object-fit:contain}
+.reel:hover figure{transform:translateY(-8px) rotate(-1deg)}
+.reel h3{margin-top:14px}
+.reel p{color:var(--soft);font-size:15px}
+.reel .v{display:inline-block;background:var(--y);color:var(--navy);font-weight:700;border-radius:999px;padding:2px 12px;margin-top:6px;font-size:15px}
+</style>
+<section class="reels band"><div class="wrap">
+<div class="head"><div><p class="kick">Top-performing content</p><h2>Four explainer Reels passed <span class="mk">180K views</span> each</h2></div>
+<div class="arrows"><button id="pv" aria-label="Previous Reel">←</button><button id="nx" aria-label="Next Reel">→</button></div></div>
+<div class="row" id="reels"></div>
+</div></section>
+
+<style>
+.flow .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,72px)}
+.ba{display:grid;gap:14px;margin-top:30px}
+.ba div{border-radius:20px;padding:22px 24px}
+.ba .b4{background:var(--card);border:1px solid var(--line)}
+.ba .b4 p{font-size:22px;font-weight:700}
+.ba .now{background:var(--navy);color:var(--cream)}
+.ba .now strong{display:block;font:900 clamp(30px,3.4vw,44px)/1.05 "ThmD",Georgia,serif;color:var(--y);margin-top:4px}
+.ba small{font-weight:700;color:var(--t);font-size:14px}
+.ba .now small{color:var(--g)}
+.steps{list-style:none;margin:0;padding:0;position:relative;display:grid;gap:14px}
+.steps::before{content:"";position:absolute;left:27px;top:20px;bottom:20px;width:3px;background:linear-gradient(var(--y),var(--t));border-radius:3px}
+.steps li{position:relative;display:grid;grid-template-columns:56px minmax(0,1fr);gap:18px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 18px 14px 0;transition:transform .3s}
+.steps li:hover{transform:translateX(8px)}
+.steps i{font-style:normal;width:56px;height:56px;border-radius:999px;background:var(--y);color:var(--navy);display:grid;place-items:center;font-weight:900;font-size:20px;margin-left:-1px;position:relative}
+.steps li:last-child i{background:var(--t);color:var(--cream)}
+.steps b{display:block}
+.steps span{color:var(--soft);font-size:15px}
+.flow .note{color:var(--soft);margin-top:16px;font-size:15px}
+@media(max-width:820px){.flow .wrap{grid-template-columns:1fr}}
+</style>
+<section class="flow band" id="workflow"><div class="wrap">
+<div>
+<p class="kick">How I work</p>
+<h2>AI workflows turned days of work into <span class="mk">one sitting</span></h2>
+<div class="ba">
+<div class="b4"><small>Before</small><p>1 day per carousel · 3 days per Reel</p></div>
+<div class="now"><small>Now</small><strong>A full week of content in under 3 hours</strong></div>
+</div>
+</div>
+<div>
+<ol class="steps" id="steps"></ol>
+<p class="note">Each step runs on reusable Claude Skills I built, so quality stays consistent from week to week.</p>
+</div>
+</div></section>
+
+<style>
+.proj{background:var(--card);border-block:1px solid var(--line)}
+.p1{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(28px,4vw,60px);align-items:center;margin-top:36px}
+.devices{position:relative;padding-right:clamp(40px,8vw,110px)}
+.laptop{background:#1d1d1f;border-radius:18px 18px 6px 6px;padding:12px 12px 16px;box-shadow:0 30px 60px #0e2f3a40}
+.screen{height:clamp(240px,30vw,400px);overflow:hidden;border-radius:6px;background:#fff;position:relative}
+.screen img{width:100%;height:auto;animation:scrollpg 14s ease-in-out infinite alternate}
+.screen:hover img{animation-play-state:paused}
+.base{height:14px;background:linear-gradient(#cfcfd3,#a9a9ae);border-radius:0 0 14px 14px;margin:0 -4%}
+.phone{position:absolute;right:0;bottom:-24px;width:clamp(96px,12vw,150px);background:#0E2F3A;border-radius:26px;padding:7px;box-shadow:0 24px 50px #0e2f3a55}
+.phone .scr{aspect-ratio:9/19;overflow:hidden;border-radius:20px;background:#fff}
+.phone img{width:100%;height:auto;animation:scrollph 22s linear infinite alternate}
+@keyframes scrollpg{0%,12%{transform:translateY(0)}88%,100%{transform:translateY(calc(-100% + clamp(240px,30vw,400px)))}}
+@keyframes scrollph{0%,6%{transform:translateY(0)}94%,100%{transform:translateY(-82%)}}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.chips span{border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:6px 14px;font-weight:500;font-size:15px}
+.p1 h3{font:900 clamp(26px,3vw,36px)/1.1 "ThmD",Georgia,serif;margin-bottom:12px}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:56px}
+.grid2 figure,.grid3 figure{margin:0}
+figcaption{margin-top:12px}
+figcaption b{display:block}
+figcaption span{color:var(--soft);font-size:15px}
+.grid3{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr) minmax(0,.9fr);gap:24px;margin-top:30px;align-items:start}
+.awj{margin-top:90px}
+@media(max-width:820px){.p1,.grid2,.grid3{grid-template-columns:1fr}}
+</style>
+<section class="proj band" id="projects"><div class="wrap">
+<p class="kick">Web projects</p>
+<h2>I build the websites, too</h2>
+<div class="p1">
+<div class="devices rv">
+<div class="laptop"><div class="screen"><img src="img/shadan_home.jpg" alt="Shadan jewelry store home page, scrolling from the hero to the product grid"></div></div><div class="base"></div>
+<div class="phone"><div class="scr"><img src="img/shadan_mobile.jpg" alt="Shadan store on a phone, scrolling through products"></div></div>
+</div>
+<div>
+<h3>Shadan: a bilingual jewelry store, built end to end</h3>
+<p class="lead">A full online store in Arabic and English, with right-to-left layout, cart and checkout, secure login, and an admin side to run it.</p>
+<div class="chips"><span>React</span><span>Node.js</span><span>Express</span><span>MongoDB</span><span>Redux Toolkit</span><span>JWT auth</span></div>
+</div>
+</div>
+<div class="grid2">
+<figure class="rv"><img class="shot" src="img/shadan_users.jpg" alt="Shadan users management page listing users with admin or user roles"><figcaption><b>Users &amp; roles</b><span>Manage customers and admins, with role-based access on every page.</span></figcaption></figure>
+<figure class="rv"><img class="shot" src="img/shadan_orders.jpg" alt="Shadan orders page with totals, payment and delivery status and a PDF invoice button"><figcaption><b>Orders &amp; invoices</b><span>Track payment and delivery, search orders, and export PDF invoices.</span></figcaption></figure>
+</div>
+<div class="awj">
+<h3 style="font:900 clamp(26px,3vw,36px)/1.1 'ThmD',Georgia,serif">AWJ: a platform connecting students with institutions</h3>
+<p class="lead" style="margin-top:12px">Students build their professional profile, browse universities and training providers, and enrol in courses like Arduino, IoT and 3D printing.</p>
+<div class="grid3">
+<figure class="rv"><img class="shot" src="img/awj_home.jpg" alt="AWJ home page with hero, features, user reviews and institutions"><figcaption><span>Home page</span></figcaption></figure>
+<figure class="rv"><img class="shot" src="img/awj_list.jpg" alt="AWJ institutions page with UTAS Suhar, Sensor company and Sultan Qaboos University"><figcaption><span>Institutions</span></figcaption></figure>
+<figure class="rv"><img class="shot" src="img/awj_inst.jpg" alt="AWJ profile page for Sensor EPS listing Arduino, IoT and 3D printer courses"><figcaption><span>Institution profile with courses</span></figcaption></figure>
+</div>
+</div>
+</div></section>
+
+<style>
+.prod .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.items{display:grid;gap:4px;margin-top:26px}
+.items div{border-top:1px solid var(--line);padding:16px 0}
+.items p{color:var(--soft)}
+.items .ar{font-family:"Thm",Arial,sans-serif}
+.phones{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:start}
+.phones img{border-radius:22px;box-shadow:0 20px 44px #0e2f3a33;width:100%;height:auto;background:#fff}
+.phones img:last-child{margin-top:48px}
+@media(max-width:820px){.prod .wrap{grid-template-columns:1fr}}
+</style>
+<section class="prod band" id="products"><div class="wrap">
+<div>
+<p class="kick">Digital products</p>
+<h2>From a guide to courses: Satr sells what I teach</h2>
+<div class="items">
+<div><h3>“From Idea to Content” <span class="ar">(من فكرة إلى محتوى)</span></h3><p>A paid guide to producing a full week of content in one session with AI tools.</p></div>
+<div><h3>25 animation styles with Claude</h3><p>A free guide, downloaded 40 times so far.</p></div>
+<div><h3>Courses &amp; consultations</h3><p>All in one store: <a href="https://tenmeya.io/satr">tenmeya.io/satr</a></p></div>
+</div>
+<a class="btn" style="margin-top:22px;background:var(--navy);color:var(--cream)" href="https://tenmeya.io/satr">Visit the store →</a>
+</div>
+<div class="phones rv">
+<img src="img/book.jpg" alt="Product page for the From Idea to Content guide, priced at 14.99 US dollars">
+<img src="img/store.jpg" alt="Satr Digital Solutions store page listing the guide and a free animation guide">
+</div>
+</div></section>
+
+<style>
+.stage{background:var(--navy);color:var(--cream)}
+.stage .kick{color:var(--g)}
+.sg{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px;margin-top:36px}
+.sg img{border-radius:22px;width:100%;height:auto}
+.sg figcaption span{color:#B9CCC8}
+.big{background:var(--y);color:var(--navy);border-radius:22px;padding:24px;margin-top:24px;display:flex;align-items:baseline;gap:16px;flex-wrap:wrap}
+.big b{font:900 clamp(44px,5vw,64px)/1 "ThmD",Georgia,serif}
+@media(max-width:820px){.sg{grid-template-columns:1fr}}
+</style>
+<section class="stage band"><div class="wrap">
+<p class="kick">Training &amp; speaking</p>
+<h2>On stage and in the room, I explain tech to real people</h2>
+<div class="sg">
+<figure class="rv"><img src="img/talk1.jpg" alt="Khadija delivering the closing speech of the Maseer programme at a podium"><figcaption><span>Delivering the closing speech of the Maseer programme</span></figcaption></figure>
+<div>
+<figure class="rv"><img src="img/sensor.jpg" alt="Khadija at a Sensor exhibition table with student robotics and 3D printing projects"><figcaption><span>Presenting student projects with Sensor</span></figcaption></figure>
+<div class="big"><b>~300</b><span>students trained in coding, Arduino and 3D design</span></div>
+</div>
+</div>
+</div></section>
+
+<style>
+.svc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:36px}
+.svc div{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px;transition:transform .3s,background .3s}
+.svc div:hover{transform:translateY(-8px);background:var(--y);color:var(--navy)}
+.svc div:hover p{color:var(--navy)}
+.svc svg{width:44px;height:44px;margin-bottom:18px;color:var(--t)}
+.svc p{color:var(--soft);margin-top:8px;font-size:16px}
+.open{margin-top:30px;font-size:19px;color:var(--soft)}
+@media(max-width:980px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.svc{grid-template-columns:1fr}}
+</style>
+<section class="band" id="services"><div class="wrap">
+<p class="kick">Services</p>
+<h2>What I can do for <span class="mk">your brand</span></h2>
+<div class="svc" id="svc"></div>
+<p class="open">Open to full-time roles, freelance projects and collaborations, on-site in Oman or remote.</p>
+</div></section>
+
+<style>
+.contact{background:var(--navy);color:var(--cream)}
+.contact h2{font-size:clamp(40px,6.4vw,84px);max-width:16ch}
+.contact h2 em{font-style:normal;color:var(--y)}
+.cgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:48px;border-top:1px solid #2B5562;padding-top:32px}
+.cgrid p{font-weight:700;color:var(--g);font-size:15px;margin-bottom:6px}
+.cgrid a,.cgrid span{display:block;text-decoration:none;color:var(--cream);padding:3px 0;overflow-wrap:anywhere}
+.cgrid a:hover{color:var(--y)}
+footer{background:#081D24;color:#9FB3AE;text-align:center;padding:22px 16px;font-size:14px}
+@media(max-width:820px){.cgrid{grid-template-columns:1fr}}
+</style>
+<section class="contact band" id="contact"><div class="wrap">
+<p class="kick" style="color:var(--g)">Let’s work together</p>
+<h2>Let’s make something people <em>actually understand</em></h2>
+<div class="cgrid">
+<div><p>Contact</p><span>+968 9758 0695</span><span>Khadijalmaqbali@gmail.com</span></div>
+<div><p>Satr</p><a href="https://www.instagram.com/meetsatr/?utm_source=ig_web_button_share_sheet">instagram.com/meetsatr</a><a href="https://tenmeya.io/satr">tenmeya.io/satr</a></div>
+<div><p>Work</p><a href="https://www.linkedin.com/in/khadija-al-moqbali">linkedin.com/in/khadija-al-moqbali</a><a href="https://github.com/Khadija-almoqbali">github.com/Khadija-almoqbali</a></div>
+</div>
+</div></section>
+<footer>© 2026 Khadija Al-Maqbali · Satr | سَطر</footer>
+
+<script>
+{
+const tk=["Content strategy","Reels & carousels","Motion graphics","AI workflows","Claude Skills","Arabic & English copy","React","Node.js","MongoDB","Training"];
+const t=document.getElementById('tk');t.innerHTML=[...tk,...tk].map(x=>`<span>${x}</span>`).join('');
+
+const reels=[["r_thu","Why devs fear Thursdays","251K","Tech humour","Reel cover: why programmers fear Thursday deploys, 251K views"],["r_sql","SQL vs MySQL","216K","Concept explainer","Reel cover: SQL vs MySQL, what is the difference, 216K views"],["r_git","Git vs GitHub","198K","Concept explainer","Reel cover: Git vs GitHub, what is the difference, 198K views"],["r_muse","Meta’s Muse agent","181K","AI news","Reel cover: three things Meta's Muse agent does for you, 181K views"]];
+const row=document.getElementById('reels');
+row.innerHTML=reels.map(r=>`<div class="reel"><figure><img src="img/${r[0]}.jpg" alt="${r[4]}" loading="lazy"></figure><h3>${r[1]}</h3><span class="v">${r[2]} views</span><p>${r[3]}</p></div>`).join('');
+const step=d=>{const w=row.querySelector('.reel')?.offsetWidth||260;row.scrollBy({left:d*(w+22),behavior:'smooth'})};
+document.getElementById('pv').onclick=()=>step(-1);document.getElementById('nx').onclick=()=>step(1);
+row.tabIndex=0;row.addEventListener('keydown',e=>{if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
+
+const steps=[["Idea & research","Topics from trends and what my audience asks"],["Script","Natural Gulf Arabic, written to be spoken"],["Visuals & motion","On-brand carousels and motion graphics"],["Edit & sound","Visuals synced to the voice-over, captions, effects"],["Publish & analyse","What drives follows, saves and shares"]];
+document.getElementById('steps').innerHTML=steps.map((s,i)=>`<li class="rv"><i>${i+1}</i><div><b>${s[0]}</b><span>${s[1]}</span></div></li>`).join('');
+
+const ic={chart:'<path d="M4 20V10M10 20V4M16 20v-7M22 20H2" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round"/>',play:'<rect x="2.5" y="4" width="19" height="16" rx="4" stroke="currentColor" stroke-width="2.2" fill="none"/><path d="M10 9l5 3-5 3z" fill="currentColor"/>',bolt:'<path d="M13 2L4 14h7l-1 8 9-12h-7z" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linejoin="round"/>',code:'<path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round"/>'};
+const svc=[["chart","Content strategy","Monthly calendars, content pillars and reports on what works."],["play","Reels & carousels","Scripts, motion graphics and editing, in Arabic and English."],["bolt","AI content workflows","Systems that let a small team publish more, at steady quality."],["code","Websites","Landing pages and full web apps, built with React and Node.js."]];
+document.getElementById('svc').innerHTML=svc.map(s=>`<div class="rv"><svg viewBox="0 0 24 24" aria-hidden="true">${ic[s[0]]}</svg><h3>${s[1]}</h3><p>${s[2]}</p></div>`).join('');
+
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(!still&&'IntersectionObserver' in window){
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.remove('off');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
+document.querySelectorAll('.rv').forEach((el,i)=>{const r=el.getBoundingClientRect();if(r.top>innerHeight){el.classList.add('off');el.style.transitionDelay=(i%3)*90+'ms';io.observe(el)}});
+const co=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;co.unobserve(e.target);const el=e.target,n=+el.dataset.n,s=el.dataset.s,dec=n%1?1:0,t0=performance.now();const f=t=>{const k=Math.min(1,(t-t0)/1200),v=n*(1-Math.pow(1-k,3));el.textContent=v.toFixed(dec)+s;if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)}),{threshold:.6});
+document.querySelectorAll('[data-n]').forEach(el=>co.observe(el));
+}
+}
+</script>
+</body>
+</html>
